@@ -1,5 +1,3 @@
-# The Vision
-
 For Civic Tech projects – right now it’s hard to start, and harder to stay!
 CivicTech should be easier, and it should be fun!
 
